@@ -1,0 +1,11 @@
+# Exclure les fichiers inutiles pour réduire la taille de l'image
+__pycache__
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+
+# Exclure les environnements virtuels Python
+venv/
+.venv/
